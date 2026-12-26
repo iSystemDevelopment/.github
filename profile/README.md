@@ -2,7 +2,7 @@
 
 # iSystem Development
 
-> **Precision instruments & browser-native tools — DIODAC ELECTRONICS**
+> **Precision instruments & browser-native tools**
 
 Human engineering leads every product; AI tools accelerate design, review, and documentation as part of our standard workflow.
 
